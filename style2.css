@@ -1,0 +1,52 @@
+.music_player {
+    width: 50%;
+    height: 65px;
+    display: flex;
+    justify-content: space-between;
+}
+
+.first-block {
+    width: 25%;
+    display: flex;
+    align-items: center;
+    padding: 0.5rem;
+
+}
+
+.pla {
+    margin-left: 5px;
+}
+
+.pla1 {
+    font-size: 0.9rem;
+    opacity: 0.9;
+}
+
+.pla2 {
+    font-size: 0.6rem;
+    opacity: 0.5;
+}
+
+.play i{
+    margin-left: 0.75rem;
+    opacity: 0.5;
+}
+.min {
+    height: 100%;
+}
+
+.second-block {
+    width: 25%;
+    display: flex;
+    align-items: center;
+    margin-right: 2rem;
+}
+
+.block-item i {
+    margin: 0.75rem;
+    opacity: 0.5;
+
+}
+.second-block input {
+    text-decoration: dashed;
+}
